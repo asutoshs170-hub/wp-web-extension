@@ -1,4 +1,4 @@
-# WhatsApp Web Hover Extension
+# WhatsApp Web Blur Extension
 
 A personal Chrome extension that protects your privacy on WhatsApp Web by blurring messages and other selected content. Content becomes visible only when you hover over it.
 
