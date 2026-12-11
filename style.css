@@ -1,0 +1,36 @@
+
+/* =================================
+   WhatsApp Hover Blur Extension
+   ================================= */
+
+/* Blur all targeted elements by default */
+.whatsapp-hover-blur {
+    filter: blur(6px) !important;
+    transition: filter 0.2s ease-in-out !important;
+    cursor: pointer !important;
+}
+
+/* Reveal content when hovering */
+.whatsapp-hover-blur.whatsapp-hover-reveal {
+    filter: blur(0) !important;
+}
+
+/* Smooth transition for images */
+.whatsapp-hover-blur img {
+    transition: filter 0.2s ease-in-out !important;
+}
+
+/* Prevent text selection while blurred */
+.whatsapp-hover-blur:not(.whatsapp-hover-reveal) {
+    user-select: none !important;
+}
+
+/* Optional: slightly stronger blur for images */
+.whatsapp-hover-blur img {
+    filter: blur(6px);
+}
+
+/* Reveal images when parent is revealed (JS controls the reveal class) */
+.whatsapp-hover-blur.whatsapp-hover-reveal img {
+    filter: blur(0);
+}

@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp Hover Blur</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div class="logo">W</div>
+            <div class="header-text">
+                <h2>WhatsApp Hover Blur</h2>
+                <p>Privacy protection</p>
+            </div>
+        </div>
+
+        <div class="status-card">
+            <div class="status-info">
+                <span class="status-dot" id="statusDot"></span>
+                <div>
+                    <h3 id="statusText">Loading...</h3>
+                    <p>Blur protection status</p>
+                </div>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" id="blurToggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="info">
+            <p>
+                <strong>How it works?</strong>
+            </p>
+            <p>
+                WhatsApp content stays blurred until you hover over an item.
+                Move your mouse away to blur it again.
+            </p>
+        </div>
+
+        <div class="footer">
+            Personal WhatsApp privacy extension
+        </div>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
