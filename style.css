@@ -5,7 +5,7 @@
 
 /* Blur all targeted elements by default */
 .whatsapp-hover-blur {
-    filter: blur(6px) !important;
+    filter: blur(12px) !important;
     transition: filter 0.2s ease-in-out !important;
     cursor: pointer !important;
 }
@@ -27,7 +27,7 @@
 
 /* Optional: slightly stronger blur for images */
 .whatsapp-hover-blur img {
-    filter: blur(6px);
+    filter: blur(12px);
 }
 
 /* Reveal images when parent is revealed (JS controls the reveal class) */
